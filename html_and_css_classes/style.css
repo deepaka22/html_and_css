@@ -1,0 +1,119 @@
+
+.navbar1{
+    border-bottom: 2px solid black;
+    padding: 1rem;
+    text-align: end;
+    margin-bottom: 2rem;
+    background-color: bisque;
+    position: sticky;
+    top:0;
+     margin : -8px -8px 0px -8px;
+    /* position: relative; */
+    /* margin: -8px; */
+}
+body{
+    /* overflow-x: hidden; */
+   
+        /* padding: 2px; */
+    /* border: 2px; */
+}
+
+.btndiv{
+    position: fixed;
+    bottom: 12px;
+    right: 10px;
+    padding: clamp(2px, 4, 20px)
+    
+    
+    }
+
+.h2_logoMaker{
+    display: inline;
+    position: absolute;
+    left: 8px;
+    top: -4px;
+    /* padding: 8px; */
+}
+#Red{
+    background-color: red;
+    height: 1rem;
+    
+}
+
+#blue{
+    background-color: blue;
+    height: 1rem;
+    }
+#Green{
+   background-color: green; 
+    height: 1rem;
+     }
+.flexBox{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    border: 2px solid blueviolet;
+    /* height: 4rem; */
+    align-items: center;
+    gap: 0.1em;
+    flex-wrap: wrap;
+}
+.section_flexbox{
+    display: flex;
+    justify-content: center;
+} 
+*{
+ box-sizing: border-box;
+}
+body{
+    /* min-width: 100%; */
+    /* overflow-x: hidden; */
+}
+
+
+.grid-div{
+    /* border: 2px solid black; */
+    /* background-color: red; */
+    display: grid;
+    grid-template-columns:repeat(5,19%);
+    grid-template-rows: repeat(3,75px);
+    width: 50vw;
+    /* grid-gap:1%; */
+    /* align-items: center; */
+    justify-content:center;
+    /* align-items: center; */
+/* grid-row-start: 1; */
+/* grid-row-end: 2; */
+    
+
+}
+
+.grid-div>div{
+    background-color: blueviolet;
+    border: 1px solid white;
+}
+
+.grid-items1{
+
+grid-row-start: span 2;
+
+/* grid-column-start: span 4; */
+/* grid-column-end: span 5; */
+    /* grid-row-end:12; */
+/* padding:  0.5rem ; */
+/* margin:  0.5rem 0.1rem 0.5rem 0.1rem; */
+/* display: inline; */
+    /* grid-column-start: 2; */
+    /* grid-column-end: 12; */
+}
+
+/* .grid-items5{
+    grid-row-start:span 3 ;
+} */
+
+.grid-items2{
+    grid-column-start: span 3;
+}
+ .grid-section{
+background-color: aqua;
+} 
