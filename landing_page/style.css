@@ -1,0 +1,316 @@
+
+*{
+    /* background-color: #FEFCFB; */
+}
+body{
+    overflow-x: hidden;
+    /* margin-right: 2rem; */
+    /* margin: 0; */
+}
+.header-div{
+    margin-top: 1rem;
+    margin-bottom: 0.5rem;
+}
+.nav_bar{   
+    display: grid;
+    grid-template-columns: 33% 33% 33%;
+    grid-template-rows: (4rem, auto);
+    margin-top: 2rem;
+}   
+
+.nav_bar > div> a {
+    text-decoration: none;
+    color: black;
+   
+}
+.nav-div1{
+    text-align: start;
+    font-weight: 450;
+    font-size:large;
+
+}
+.nav-div2{
+    text-align: center;
+    
+}
+.nav-div3{
+    text-align: center;
+}
+
+.Trabook{
+    margin-left: 2rem;
+    font-weight:bolder ;
+    font-family:sans-serif;
+}
+
+.Home{
+    padding-right: 5px;
+    font-family:sans-serif;
+}
+.About{
+    padding-left: 5px;
+    padding-right: 5px;
+    font-family:sans-serif;
+
+}
+.Destination{
+    padding-left: 5px;
+    padding-right: 5px;
+    font-family:sans-serif;
+
+}
+.Tour{
+        padding-left: 5px;
+    padding-right: 5px;
+    font-family:sans-serif;
+
+}
+.Blog{
+    padding-left: 5px;
+    padding-right: 5px;
+    font-family:sans-serif;
+
+}
+.image-div{
+    width: 12px;
+}
+.Login{
+    color: #FD8D3A !important;
+    font-family:sans-serif;
+    padding-right: 2rem;
+
+}
+.header_button{
+    background-color: #FA7436 ;
+    color: #FEFCFB;
+    padding: 0.5rem;
+    border-radius: 5px;
+    border: none;
+    padding-left: 1rem;
+    padding-right: 1rem;
+}
+
+/* End of Nav bar  */
+
+.cumulative-div{
+
+    /* border: 2px solid black; */
+    margin-left: 2rem;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.section-div{
+    width: 50%;
+    /* background-color: aqua; */
+    font-family: sans-serif;
+    font-size: 2.2em;
+}
+.section-para{
+    font-size: 0.5em;
+    opacity: 0.5;
+
+}
+.btn{
+    padding:  1.2em;
+    color: #FD8D3A;
+    background-color: #FEFCFB;
+    border-color:#FD8D3A ;
+    font-family: sans-serif;
+    border-radius: 5px;
+    font-weight: bolder;
+    /* margin-top: auto; */
+
+}
+.image-div1{
+    width: 50%;
+    /* background-color: blue; */
+    font-family: sans-serif;    
+
+}
+.image-class{
+    width: 100%;
+    height: auto;
+}
+.journey-color{
+    color: #FD8D3A;
+}
+
+
+/* **********************end of 1st section *********************  */
+
+.card-div{
+    background-color: aliceblue;
+    width: 100%;
+    height: 5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.section2{
+    margin-top: 2rem;
+}
+.sample-maindiv{
+   display: flex;
+   justify-content: center;  
+}
+
+.sample-div{
+    height: 7rem;
+    width: 50%;
+    background-color: white;
+    /* border: 2px solid red;  */
+    display: flex; 
+    justify-content: space-around;
+    align-items: center;
+    border-radius:4px ;
+    font-family: sans-serif;   
+    font-size:medium;
+}
+.break-tags{
+    margin-top: 1em;
+    opacity: 0.5;
+    font-family: sans-serif;
+    font-size: smaller;    
+}
+
+br{
+background-color: red;
+}
+.Explore-btn{
+    padding:  1.2em;
+    color:white;
+    background-color:#FA7436;
+    border: none;
+    /* border-color:#FD8D3A ; */
+    font-family: sans-serif;
+    border-radius: 5px;
+    font-weight: bolder;
+}
+.heading-para-div{
+    margin-top: 5rem;
+    text-align: center;
+}
+
+/* **************section2 ending************ */
+.section3{
+    background-color: #F7F8FC;
+}
+.heading-para-div{  
+    padding-top: 6rem;
+}
+.section3-heading{
+    font-family:Sans-serif ;
+}
+.section3-para{
+    opacity: 0.4;   
+}
+
+.card-section{
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+    display: flex; 
+    justify-content: center;
+    align-items: center; 
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+.card{
+    background-color: white;
+    border-radius: 16px;   
+    width: 20%;
+}
+.section3-2image{
+    margin: 1rem;
+    
+}
+.section3-2heading{
+ margin: 1rem;
+ font-family:Sans-serif ;
+ font-size: medium;
+}
+.section3-2para{
+ margin: 1rem;
+ font-family:Sans-serif ;
+ font-size: smaller;
+ opacity: 0.4;
+}
+
+/* ***********end of section 3***************** */
+.section4{
+    margin-left: 2rem;
+    margin-right: 2rem;
+    padding-bottom: 5rem;
+}
+.headings-para-div{
+     padding-top: 6rem;
+     text-align: center;
+}
+.card-section2{
+    margin-top: 5rem;
+    /* background-color: #FD8D3A; */
+}
+.card2{
+    border-radius: 10px;   
+    width: 20%;
+    border: 2px solid #f9faff;
+    /* background-color: red; */
+}
+.card2:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 24px #FD8D3A;
+
+}
+.section4-2image{
+    border-radius: 5px;
+    width: 100%;
+    height: 18rem;
+}
+.card-items-grid{
+    /* background-color: blue; */
+    display: flex;
+    align-items: center;
+    font-family:Sans-serif ;
+   
+}
+.section4-2heading{
+ /* background-color: red; */
+ text-align: start;
+ padding-left: 8px;
+ width: 80%;
+}
+.star-rating{
+    /* background-color: aqua; */
+    width: 20%;
+}
+.card-section2{
+    display: flex;
+    gap: 1rem;
+    justify-content: space-between;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 25px;
+}
+.buttons a {
+  width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  border: 1px solid #ddd;
+  border-radius: 50%;
+  text-decoration: none;
+  color: #555;
+  font-size: 22px;
+}
+
+.buttons a:hover {
+  background: #ff743d;
+  color: white;
+}
+
+/* *************************************** */
