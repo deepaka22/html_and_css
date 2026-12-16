@@ -1,6 +1,7 @@
 
 *{
-    /* background-color: #FEFCFB; */
+
+    caret-color: transparent;
 }
 body{
     overflow-x: hidden;
